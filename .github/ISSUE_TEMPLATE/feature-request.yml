@@ -1,9 +1,9 @@
 name: ✨ 機能リクエスト
 description: 新機能の提案や既存機能の改善リクエスト
 title: "[FEATURE] "
-labels: ["enhancement", "status:triage"]
+labels: ["enhancement", "triage"]
 assignees: 
-  - user
+  - isobecci
 body:
   - type: markdown
     attributes:
