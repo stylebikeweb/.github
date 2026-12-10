@@ -1,9 +1,9 @@
 name: 🐞 バグ報告
 description: システムの問題や不具合を報告する
 title: "[BUG] "
-labels: ["bug", "status:triage"]
+labels: ["bug", "triage"]
 assignees: 
-  - user
+  - isobecci
 body:
   - type: markdown
     attributes:
