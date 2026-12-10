@@ -2,7 +2,7 @@
 name: Web Dev Issue Template
 about: Web Dev Issue Template について
 title: "[Issue Title]"
-assignees: user
+assignees: [ "isobecci" ]
 ---
 
 ## 課題（具体的に)
